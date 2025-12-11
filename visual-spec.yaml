@@ -1,0 +1,149 @@
+apiVersion: design-system.ai/v1
+kind: VisualSpecification
+metadata:
+  brand: "Charty"
+  concept: "Neural Nexus"
+  generated_at: "2025-12-11"
+  context: "Full Site Visual Language"
+
+site_dna:
+  personality: "The design projects an entity that is hyper-intelligent, precise, and effortlessly powerful. It feels like a futuristic command center—dark, quiet, but humming with immense processing power."
+  
+  color_logic:
+    canvas: "Deepest void black (#050505) creates infinite depth."
+    energy: "Electric Blue (#007AFF) represents active intelligence and data flow."
+    structure: "Cool greys and semi-transparent glass define boundaries without blocking the view."
+  
+  materiality:
+    glass: "High-end optical glass. Frosted backgrounds (backdrop-filter: blur(12px)) with sharp, glossy edges."
+    light: "Data is light. Information glows against the dark background."
+    void: "Negative space is not empty; it's a medium for light to travel through."
+
+  typography_energy:
+    headers: "Bold, confident, tight tracking. 'Inter' set to display weights."
+    data: "Monospace numbers (tabular-nums) implies precision and engineering."
+    
+  motion_identity:
+    flow: "Continuous, liquid movement. Data doesn't jump; it streams."
+    reactivity: "Interface feels alive—elements gently pulse or glow when interacted with."
+    physics: "Weightless. Elements float in the void, unaffected by gravity."
+
+visual_assets:
+  # ------------------------------------------------------------------
+  # ICONS
+  # Style: "Neon Wireframe" - Thin strokes, glowing endpoints, open shapes
+  # ------------------------------------------------------------------
+  - id: "icon-set-core"
+    asset_type: "SVG Icon Set"
+    style:
+      stroke: "1.5px solid white"
+      fill: "None"
+      glow: "Blue drop-shadow (0 0 10px rgba(0,122,255,0.4))"
+      corners: "Slightly rounded (2px)"
+    items:
+      - name: "Data Extraction"
+        metaphor: "A funnel constructed of wireframe lines, turning chaos particles into a grid."
+      - name: "Insights"
+        metaphor: "An eye symbol formed by data nodes, or a magnifying glass focusing light."
+      - name: "Workflow"
+        metaphor: "Three nodes connected by a pulsing line, suggesting a path."
+      - name: "Security"
+        metaphor: "A shield constructed of hexagonal grid lines."
+
+  # ------------------------------------------------------------------
+  # PRODUCT VISUALS
+  # Style: "Abstracted UI" - No generic screenshots. Glassmorphic reconstructions.
+  # ------------------------------------------------------------------
+  - id: "vis-product-hero"
+    asset_type: "3D Composite / UI Mockup"
+    description: "The main interface reconstruction."
+    layers:
+      base: "Dark grid representing the spreadsheet. Rows are faint grey lines."
+      content: "Data cells are glowing pills (green/blue) rather than text."
+      overlay: "The AI Sidebar is a frosted glass panel floating 20px above the grid."
+      highlight: "The active cell has a neon blue border and casts a light on the grid."
+    lighting: "Top-down cool light source."
+
+  - id: "vis-chat-sidebar"
+    asset_type: "UI Component Mockup"
+    description: "Detail view of the chat interaction."
+    style:
+      container: "Glassmorphic blur (20px), 1px white/10 border."
+      bubbles_user: "Dark grey surface, right aligned."
+      bubbles_ai: "Electric blue gradient border, left aligned, glowing text."
+
+  # ------------------------------------------------------------------
+  # BACKGROUNDS & TEXTURES
+  # Style: "The Digital Void" - Subtle structure in deep space.
+  # ------------------------------------------------------------------
+  - id: "bg-features-grid"
+    asset_type: "CSS/SVG Pattern"
+    pattern: "Isometric hex grid."
+    opacity: "3% (very subtle)."
+    behavior: "Fade mask at edges (vignette) so it blends into the void."
+  
+  - id: "bg-glow-blob"
+    asset_type: "Radial Gradient"
+    definition: "radia-gradient(circle at 50% 50%, rgba(0,122,255,0.15) 0%, transparent 70%)"
+    usage: "Placed behind key 'Pro' cards or centered behind headings."
+
+conceptual_diagrams:
+  - id: "diagram-data-funnel"
+    title: "The Data Funnel"
+    purpose: "Visualizes the 'Chaos to Clarity' value prop."
+    composition: "Left-to-Right flow."
+    elements:
+      left: "Cloud of messy, disparate icons (PDF, CSV, Gmail logos) floating in chaos."
+      center: "The 'Lens' - A glowing vertical pane of glass. As items pass through, they straighten out."
+      right: "Perfectly aligned, glowing grid rows moving in unison."
+    motion: "Continuous loop of items flowing through the lens."
+
+  - id: "diagram-agent-orchestration"
+    title: "Agent Orchestration"
+    purpose: "Shows how Charty manages multiple tasks."
+    composition: "Hub and Spoke."
+    elements:
+      center: "Pulsing 'Brain' core (Charty logo symbol) with intense glow."
+      spokes: "Beams of light shooting out to satellite nodes."
+      satellites: "Smaller nodes representing 'Analysis', 'Formatting', 'Sending'."
+    motion: "Light pulses travel from center to nodes and back."
+
+schemas:
+  color_palette:
+    primary_accent: "#007AFF" # Electric Blue
+    primary_accent_glow: "rgba(0, 122, 255, 0.5)"
+    background_void: "#050505"
+    surface_glass: "rgba(15, 17, 22, 0.6)"
+    text_primary: "#FFFFFF"
+    text_secondary: "#A1A1AA"
+    
+  materials:
+    glass_panel:
+      background: "linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0.01) 100%)"
+      border: "1px solid rgba(255,255,255,0.08)"
+      backdrop_filter: "blur(12px)"
+      box_shadow: "0 4px 24px -1px rgba(0,0,0,0.2)"
+    
+    neon_border:
+      border: "1px solid #007AFF"
+      box_shadow: "0 0 10px rgba(0,122,255,0.3), inset 0 0 5px rgba(0,122,255,0.1)"
+
+motion_identity:
+  principles:
+    duration: "Slightly slow (0.4s - 0.6s) to convey weight and luxury."
+    easing: "cubic-bezier(0.2, 0.8, 0.2, 1) - snappy start, smooth settle."
+  
+  interactions:
+    hover_card:
+      transform: "translateY(-4px)"
+      border: "Color shifts from Grey to Electric Blue"
+      shadow: "Glow opacity increases from 0 to 0.4"
+    
+    scroll_reveal:
+      initial: "opacity: 0, transform: translateY(20px) scale(0.98)"
+      final: "opacity: 1, transform: translateY(0) scale(1)"
+      stagger: "100ms between grid items"
+
+    micro_click:
+      transform: "scale(0.96)"
+      duration: "0.1s"

@@ -1,0 +1,331 @@
+apiVersion: design-system.ai/v1
+kind: DesignBlueprint
+metadata:
+  generated_at: "2025-12-11T12:00:00Z"
+  reference: "https://tranquil-495tmg.peachworlds.com"
+  business_context: "Charty - AI Google Sheet Automation"
+
+blueprint:
+  summary:
+    description: >
+      The page presents a futuristic, ultra-premium dark mode aesthetic with deep black backgrounds and electric blue data-visualization accents. 
+      Visual hierarchy flows from a high-impact centered hero with a glowing 'data vortex' effect, guiding the eye down to a floating dashboard interface.
+      The design uses high-contrast white typography against void-black negative space to create a sharp, professional authority.
+      Elements relate through subtle glassmorphism and soft radial glows, creating a cohesive, high-tech 'intelligence' mood.
+    mood: "Sophisticated, Powerful, Intelligent, Data-Driven"
+    hierarchy: "Centered Hero -> Floating Dashboard -> Feature Grid -> Trust Signals"
+
+  color_system:
+    primary:
+      hex: "#FFFFFF"
+      usage: "Headlines, Primary Text, Primary Button Text"
+      mood: "Clarity, Precision"
+    secondary:
+      hex: "#A1A1AA" # Zinc-400
+      usage: "Subheadlines, Body Text, Footer Links"
+      mood: "Subtle, Technical"
+    accent:
+      hex: "#007AFF" # Electric Blue (Reference Match)
+      usage: "Hero Glow, Primary Button Background, Active States, Links"
+      mood: "Electric, Tech, Trust"
+    accent_gradient:
+      value: "linear-gradient(180deg, #007AFF 0%, #00C6FF 100%)"
+      usage: "Hero Particle Effect, 'Pro' plan highlight"
+    background:
+      hex: "#050505" # Near Black
+      usage: "Page Background"
+    surface:
+      hex: "#0F1116" # Dark Blue-Grey
+      usage: "Cards, Navbar Background, Dashboard Background"
+    border:
+      hex: "#1F2937" # Dark Grey
+      usage: "Card Borders, Separators"
+
+  typography:
+    families:
+      primary: "Inter, system-ui, -apple-system, sans-serif"
+    scale:
+      h1:
+        size: "64px" # Mobile: 40px
+        weight: 700
+        line_height: "1.1"
+        letter_spacing: "-0.02em"
+        alignment: "center"
+      h2:
+        size: "48px"
+        weight: 600
+        line_height: "1.2"
+        letter_spacing: "-0.01em"
+      h3:
+        size: "24px"
+        weight: 600
+        line_height: "1.3"
+      body:
+        size: "18px"
+        weight: 400
+        line_height: "1.6"
+        color: "secondary"
+      button:
+        size: "15px"
+        weight: 500
+        transform: "none"
+      badge:
+        size: "13px"
+        weight: 500
+        casing: "uppercase"
+
+  components:
+    navbar:
+      style: "floating_pill"
+      background: "rgba(15, 17, 22, 0.8)" # Glassy
+      backdrop_filter: "blur(12px)"
+      border_radius: "100px"
+      border: "1px solid rgba(255,255,255,0.1)"
+      content: 
+        - logo: "Charty (Electric blue icon)"
+        - links: ["Features", "Use Cases", "Pricing"]
+        - cta: "Start Free Trial"
+
+    buttons:
+      primary:
+        background: "#FFFFFF"
+        text_color: "#000000"
+        border_radius: "100px"
+        padding: "12px 28px"
+        icon: "arrow-right"
+        hover: "transform: scale(1.05)"
+      secondary:
+        background: "rgba(255,255,255,0.1)"
+        text_color: "#FFFFFF"
+        border_radius: "100px"
+        padding: "12px 28px"
+        border: "1px solid rgba(255,255,255,0.2)"
+        hover: "background: rgba(255,255,255,0.15)"
+
+    cards:
+      feature:
+        background: "transparent"
+        border: "none"
+        layout: "icon top-left, text below"
+      trust:
+        background: "#0F1116"
+        border: "1px solid #1F2937"
+        border_radius: "16px"
+        padding: "32px"
+        hover: "border-color: #3B82F6, box-shadow: 0 0 30px rgba(59, 130, 246, 0.1)"
+
+    hero_dashboard:
+      frame: "Browser window chrome"
+      shadow: "0px -40px 100px rgba(0, 122, 255, 0.15)" # Upward blue glow
+      content: "Screenshot of Google Sheets with a Sidebar showing Charty AI chat"
+
+  media_guidelines:
+    hero_graphic:
+      type: "Particle Simulation"
+      description: "A funnel of blue glowing binary code or small spreadsheet cells swirling upwards, symbolizing data ingestion."
+    product_images:
+      style: "Dark Mode UI"
+      accent_color: "Match Blue #007AFF"
+      corners: "Rounded 12px"
+      shadows: "Soft blue ambient glow"
+
+  css_foundation:
+    radius:
+      sm: "8px"
+      md: "12px"
+      lg: "24px"
+      full: "9999px"
+    shadows:
+      glow: "0 0 80px rgba(0, 122, 255, 0.25)"
+      card: "0 4px 6px rgba(0,0,0,0.3)"
+    transitions:
+      default: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+
+  animations:
+    scroll:
+      type: "fade-up"
+      distance: "30px"
+      duration: "0.6s"
+    hero:
+      particle_flow: "Continuous upward flow of 'data' particles"
+      dashboard_float: "Gentle vertical hover (3s cycle)"
+    hover:
+      card_lift: "translateY(-5px)"
+      glow_intensify: "opacity 1 -> 0.8"
+
+  premium_enhancements:
+    - name: "Glassmorphic Spreadsheet Overlay"
+      description: "Make the AI chat sidebar in product screenshots semi-transparent with blur to emphasize 'overlay' nature."
+      implementation: "backdrop-filter: blur(12px), bg-opacity-80"
+    - name: "Interactive Data Particles"
+      description: "The hero particle funnel reacts slightly to mouse movement."
+    - name: "Gradient Text Headers"
+      description: "Apply subtle silver-to-white gradient on H1 to simulate metallic reflection."
+
+  sections:
+    - section: "Hero"
+      goal: "Capture attention and communicate the core value proposition immediately"
+      content:
+        headline: "Your Google Sheets, Now with Superpowers"
+        subheadline: "Automate data extraction, derive deep insights, and run powerful workflows using plain English. Stop wrestling with formulas—start chatting with your data."
+        primary_cta: "Start Automating for Free"
+        secondary_cta: "View Interactive Demo"
+        trust_text: "Trusted by operations teams at 500+ companies"
+      ui_elements:
+        - Visual: A high-fidelity 3D illustration of a "glowing data funnel" — raw spreadsheet rows entering a funnel and transforming into clean charts/insights on the other side.
+        - Input field simulation: A chat bar showing queries like 'Visualize Q3 revenue trends by region' auto-completing.
+
+    - section: "Social Proof"
+      goal: "Establish credibility with mid-market buyers"
+      content:
+        headline: "Powering operations at"
+        logos: ["TechCorp", "GrowthCo", "FinServe", "LogisticsOne", "ScaleUp"]
+      ui_elements:
+        - Monochrome logo grid with a slight hover glow effect.
+        - "10M+ Rows Processed" badge.
+
+    - section: "Problem / Pain"
+      goal: "Agitate the pain of manual spreadsheet management"
+      content:
+        headline: "Is your team drowning in data drudgery?"
+        cards:
+          - title: "Formula Fatigue"
+            text: "Wasting hours fixing broken VLOOKUPs and #REF! errors."
+          - title: "Siloed Data"
+            text: "Copy-pasting between CSVs, Excel, and Sheets manually."
+          - title: "Stale Insights"
+            text: "By the time you build the report, the data is already old."
+      ui_elements:
+        - Dark cards with subtle red/orange accent gradients (signifying pain) to contrast with the blue solution.
+        - Icons representing broken files or clock/time waste.
+
+    - section: "Solution Overview"
+      goal: "Introduce the 'Charty Way' - Connect, Chat, Automate"
+      content:
+        headline: "Turn Static Sheets into Active Intelligence"
+        subheadline: "Charty connects your data sources and gives you an AI analyst available 24/7."
+        steps:
+          - step: "1. Connect"
+            text: "Sync Google Sheets, Excel, or CSVs instantly."
+          - step: "2. Chat"
+            text: "Ask questions in plain English. No SQL or formulas needed."
+          - step: "3. Automate"
+            text: "Set up workflows that run in the background."
+      ui_elements:
+        - Interactive graphic: A line connecting a file icon -> AI brain icon -> Dashboard icon with an electric blue pulse traveling through it.
+
+    - section: "Feature Deep Dive: Natural Language Analysis"
+      goal: "Showcase the 'Chat with data' capability"
+      content:
+        headline: "Deep Insights, Zero Formulas"
+        subheadline: "Ask complex questions and get instant visualizations. Charty understands your business context."
+        bullets:
+          - "Identify trends, outliers, and correlations instantly."
+          - "Generate pivot tables and charts with a single prompt."
+          - "Export insights to slides or reports automatically."
+      ui_elements:
+        - Split screen: Left side showing a chat interface ("Show me top 5 churning customers"), Right side showing the spreadsheet instantly highlighting those rows and generating a chart.
+
+    - section: "Feature Deep Dive: Data Funnel & Automation"
+      goal: "Highlight the automation/extraction value"
+      content:
+        headline: "The Ultimate Data Funnel"
+        subheadline: "Stop manual entry. Let Charty extract, clean, and format data for you."
+        bullets:
+          - "Auto-extract data from emails or PDFs directly into Sheets."
+          - "Clean messy formatting and normalize dates/currencies."
+          - "Enrich leads with web data automatically."
+      ui_elements:
+        - Visual: The "Glowing Data Funnel" metaphor—messy floating data points organizing themselves into a perfect grid structure.
+
+    - section: "Use Cases"
+      goal: "Demonstrate versatility across teams"
+      content:
+        headline: "Built for Operations, Loved by Everyone"
+        tabs:
+          - tab: "RevOps"
+            text: "Automate commission calculations and sales forecasting without the spreadsheet sprawl."
+          - tab: "Marketing"
+            text: "Aggregate campaign data from 5 different CSV exports into one live master sheet."
+          - tab: "Finance"
+            text: "Reconcile expenses and categorize transactions using intelligent pattern matching."
+      ui_elements:
+        - Tabbed interface with screenshots changing based on selection.
+        - Neon blue active tab indicator.
+
+    - section: "Trust & Security"
+      goal: "Overcome B2B security objections"
+      content:
+        headline: "Enterprise-Grade Security"
+        subheadline: "Your data is yours. We just help you use it."
+        features:
+          - "SOC2 Compliant (In Progress)"
+          - "Bank-level AES-256 Encryption"
+          - "Private Instances Available"
+          - "No data training on your proprietary metrics"
+      ui_elements:
+        - Shield icon with a glowing lock.
+        - Subtle background grid pattern suggesting structure and safety.
+
+    - section: "Comparison"
+      goal: "Differentiate from basic AI wrappers"
+      content:
+        headline: "Why Charty?"
+        table_headers: ["Feature", "Charty", "Standard AI Wrappers", "Manual Excel"]
+        rows:
+          - ["Multi-Sheet Context", "✅ Yes", "❌ Single Sheet Only", "❌ N/A"]
+          - ["Real-Time Sync", "✅ Yes", "❌ Static Uploads", "❌ N/A"]
+          - ["Data Privacy", "✅ Enterprise Ready", "⚠️ Varies", "✅ Yes"]
+      ui_elements:
+        - Comparison table with Charty's column highlighted in a dark blue glass container.
+
+    - section: "Pricing"
+      goal: "Clear, scalable options"
+      content:
+        headline: "Simple Pricing for Powerful Automation"
+        cards:
+          - name: "Starter"
+            price: "Free"
+            features: ["1 Project", "5 Sheets", "Basic AI Chat"]
+            cta: "Start Free"
+          - name: "Pro"
+            price: "$29/mo"
+            highlight: "Most Popular"
+            features: ["10 Projects", "Unlimited Sheets", "Advanced Automation", "Priority Support"]
+            cta: "Start Trial"
+          - name: "Team"
+            price: "Custom"
+            features: ["Unlimited Everything", "SSO", "Dedicated Success Manager", "Custom Invoicing"]
+            cta: "Contact Sales"
+      ui_elements:
+        - Three vertical cards. The "Pro" card is slightly larger with a glowing blue border.
+
+    - section: "FAQ"
+      goal: "Address lingering doubts"
+      content:
+        headline: "Frequently Asked Questions"
+        questions:
+          - "Do I need to know SQL or coding? (No, plain English)"
+          - "Is my data used to train public AI models? (No, never)"
+          - "Does it work with Excel and CSVs? (Yes, we sync them all)"
+          - "Can I cancel anytime? (Yes)"
+      ui_elements:
+        - Accordion style dropdowns. Clean typography.
+
+    - section: "Final CTA"
+      goal: "Final push for conversion"
+      content:
+        headline: "Stop wrestling with data. Start mastering it."
+        subheadline: "Join thousands of operations pros saving 10+ hours a week."
+        primary_cta: "Start Your Free Trial"
+        subtext: "No credit card required • Setup in 2 minutes"
+      ui_elements:
+        - Large centered text.
+        - Background effect: A faint "warp speed" starfield effect in electric blue.
+
+    - section: "Footer"
+      goal: "Legal and secondary navigation"
+      content:
+        links: ["Product", "Company", "Resources", "Legal"]
+        copyright: "© 2025 Charty. All rights reserved."
+        socials: ["Twitter", "LinkedIn", "GitHub"]
